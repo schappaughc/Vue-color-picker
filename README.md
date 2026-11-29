@@ -2,6 +2,8 @@
 
 A small, accessible product color picker built with **Vue 3** and **Vite**. Choosing a band color updates the product preview, the color label and the price.
 
+**Live demo:** https://telehealth-storefront-demo.vercel.app/
+
 This is a learning project: my first Vue component, building on my experience with Alpine.js and Laravel Blade templates.
 
 ## Vue features used

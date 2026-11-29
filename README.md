@@ -4,7 +4,6 @@ A small, accessible product color picker built with **Vue 3** and **Vite**. Choo
 
 This is a learning project: my first Vue component, building on my experience with Alpine.js and Laravel Blade templates.
 
-**Live demo:** https://vue-color-picker-pink.vercel.app/
 
 ## Vue features used
 
@@ -39,3 +38,4 @@ Then open the local address Vite shows (usually http://localhost:5173).
 ```bash
 npm run build
 ```
+**Live demo:** https://vue-color-picker-pink.vercel.app/
